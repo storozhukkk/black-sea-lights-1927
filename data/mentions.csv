@@ -1,0 +1,10 @@
+mention_id,source_id,locator,source_family,place,clock_hm,clock_basis,uncertainty_min,status,reading_note
+P01,P1928,cols 534-535 list A1,PRI-1928-06,Sevastopol,03:23,unknown,unknown,unverified_transcription,Reported clock reading
+P02,P1928,cols 534-535 list A2,PRI-1928-06,Sevastopol,03:31,unknown,unknown,unverified_transcription,Hour glyph resembles a letter in OCR and needs scan review
+P03,P1928,cols 534-535 list A3,PRI-1928-06,Sevastopol,03:41,unknown,unknown,unverified_transcription,Reported clock reading
+P04,P1928,cols 534-535 list B1,PRI-1928-06,Cape Lukull,00:42,unknown,unknown,unverified_transcription,Reported clock reading
+P05,P1928,cols 534-535 list B2,PRI-1928-06,Cape Lukull,03:17,unknown,unknown,unverified_transcription,Reported clock reading
+P06,P1928,cols 534-535 list B3,PRI-1928-06,Cape Lukull,03:31,unknown,unknown,unverified_transcription,Reported clock reading
+P07,P1928,cols 534-535 list B4,PRI-1928-06,Cape Lukull,03:41,unknown,unknown,unverified_transcription,Reported clock reading
+P08,P1928,cols 534-535 list C1,PRI-1928-06,Yevpatoria,02:48,unknown,unknown,unverified_transcription,Reported clock reading
+P09,P1928,cols 534-535 list C2,PRI-1928-06,Yevpatoria,03:15,unknown,unknown,unverified_transcription,Reported clock reading
