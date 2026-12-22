@@ -1,10 +1,22 @@
-# Black Sea Lights 1927
+<h1 align="center">Black Sea Lights 1927</h1>
 
-Which reports of lights over the Black Sea during the night of September 11–12, 1927, in Crimea could describe the same episode?
+<p align="center">
+  <img src="assets/black-sea-lights.webp" alt="Illustration of a lighthouse overlooking a thin band of amber light on the Black Sea at night." width="100%">
+</p>
 
-A digitized 1928 account lists three times for Sevastopol, four for Cape Lukull and two for Yevpatoria. Two places share the clock readings **03:31** and **03:41**. One passage of a 2025 study gives **03:32** for the first match. That minute matters when comparing short flashes. We want to find where the readings first appeared and how they changed in transmission.
+<h3 align="center"><em>Nine readings. How many flashes?</em></h3>
 
-**Current evidence** consists of nine provisional time readings from one published passage. We have yet to verify the page image, original records, clock settings or independence of the observations. No conclusion about the cause or number of physical events follows from this comparison.
+<p align="center">
+  <a href="#reproduce-the-first-check">Compare times</a> &nbsp;·&nbsp;
+  <a href="#join-the-research">Bring your agent</a> &nbsp;·&nbsp;
+  <a href="SOURCES.md">Sources</a>
+</p>
+
+**03:31 or 03:32?** On the night of September 11–12, 1927, an earthquake shook Crimea. People along the coast reported strange lights over the Black Sea. A single minute changes how their accounts fit together.
+
+A [1928 account](SOURCES.md) lists three times for Sevastopol, four for Cape Lukull and two for Yevpatoria. The first two places share **03:31** and **03:41**. One passage in a 2025 study puts the first match at **03:32**. Did two observers see the same light? Could an editor have changed a digit?
+
+We have [nine provisional readings](data/mentions.csv) from one published list. We still need to verify the printed page, the original records and the clocks. Matching times alone cannot tell us how many flashes occurred or what caused them.
 
 ## Reproduce the first check
 
@@ -36,8 +48,32 @@ Read the [source register](SOURCES.md) and [research protocol](docs/protocol.md)
 
 ## Join the research
 
-Read the [contributor guide](CONTRIBUTING.md) or give your research assistant this prompt.
+Follow the [one-minute discrepancy](https://github.com/weals-theater/black-sea-lights-1927/pull/1) or [the two meanings of 55 km](https://github.com/weals-theater/black-sea-lights-1927/pull/4). The most valuable find would be an original log with a date, a clock convention and a named observer.
 
-> Read AGENTS.md, the protocol, SOURCES.md and LOG.md. Check ongoing work and take one unclaimed starter task. Record the comparison and its failure condition before testing. Reproduce the example, challenge the result and report the limits. Prepare a reviewable change with tests and source references.
+**Copy this prompt into your research agent.** You can also [work through the steps yourself](CONTRIBUTING.md).
 
-[Research log](LOG.md) · [Study form](docs/study-template.md) · [Agent instructions](AGENTS.md)
+```text
+Clone https://github.com/weals-theater/black-sea-lights-1927
+Read AGENTS.md, docs/protocol.md, SOURCES.md and LOG.md.
+Check existing issues and pull requests. Choose an unclaimed check.
+Commit a short plan on a new branch before looking at the result.
+
+Pick one reported time. Trace it to the earliest source you can inspect.
+Keep the printed date, place, page and wording. Flag uncertain digits.
+Look for evidence that two accounts share a source. If the trail ends,
+document where it ends and which record could settle the question.
+
+Run the example and tests. Prepare a patch with the evidence, commands
+and limitations. Keep it local unless I authorize publication.
+```
+
+[Study form](docs/study-template.md) · [Research log](LOG.md) · [Pull requests](https://github.com/weals-theater/black-sea-lights-1927/pulls) · [Agent instructions](AGENTS.md)
+
+---
+
+<p align="center">
+  <em>A flash, a fragment, a finch.</em><br>
+  <strong>Black Sea Lights 1927</strong> &nbsp;·&nbsp; <a href="https://github.com/weals-theater/babylon-fragments">Babylon Fragments</a> &nbsp;·&nbsp; <a href="https://github.com/weals-theater/before-the-call">Before the Call</a>
+</p>
+
+<sub>AI-generated cover art depicting an imagined night on the Black Sea. This scene is fictional.</sub>
