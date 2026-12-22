@@ -16,7 +16,7 @@
 
 A [1928 account](SOURCES.md) lists three times for Sevastopol, four for Cape Lukull and two for Yevpatoria. The first two places share **03:31** and **03:41**. One passage in a 2025 study puts the first match at **03:32**. Did two observers see the same light? Could an editor have changed a digit?
 
-We have [nine provisional readings](data/mentions.csv) from one published list. We still need to verify the printed page, the original records and the clocks. Matching times alone cannot tell us how many flashes occurred or what caused them.
+We have [nine provisional readings](data/mentions.csv) from one published list. A [scan check](studies/lukull-first/result.md) found 00:42 at Cape Lukull in 1928 and 00:43 in a later table citing it. The original records and clocks remain unverified. Matching times alone cannot tell us how many flashes occurred or what caused them.
 
 ## Reproduce the first check
 
